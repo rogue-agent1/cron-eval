@@ -1,11 +1,17 @@
 # cron_eval
 
-cron_eval: Cron expression evaluator and next-run calculator.
+Cron expression evaluator with next-run calculation
 
-Single-file, zero-dependency Python CLI.
+Single-file, zero-dependency Python CLI tool.
 
 ## Usage
 
 ```bash
-python3 cron_eval.py test
+python cron_eval.py --help
+```
+
+## Test
+
+```bash
+python -c "import cron_eval; cron_eval.test()"
 ```
